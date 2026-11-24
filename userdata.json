@@ -41,4 +41,11 @@
         "expirydate": "15-06-2027",
         "Allowoffline": false
     },
+    {
+        "device_id": "e01c8308bc0f0834",
+        "username": "shubham",
+        "password": "shubham123",
+        "expirydate": "31-12-2027",
+        "Allowoffline": true
+    },
 ]
