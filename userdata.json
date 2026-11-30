@@ -48,4 +48,11 @@
         "expirydate": "31-12-2027",
         "Allowoffline": true
     },
+    {
+        "device_id": "0c1a707b98d24242",
+        "username": "Reddy",
+        "password": "Prakash123",
+        "expirydate": "31-12-2027",
+        "Allowoffline": true
+    },
 ]
